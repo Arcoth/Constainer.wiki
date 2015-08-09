@@ -10,8 +10,8 @@ Current features of this library include
  - **`BasicArray`**, an `std::array` clone.
  - **`BasicVector`**, an `std::vector` clone.
  - **`BasicString`**, an `std::basic_string` clone. 
- - Algorithms as known from `<algorithm>` and `<iterator>`, and extensions (e.g. `iota_n`, `find_first_not_of`)
- - Sophisticated parser functions for both floating point and integer types.
+ - **Algorithms** as known from `<algorithm>` and `<iterator>`, and extensions (e.g. `iota_n`, `find_first_not_of`)
+ - Sophisticated **parsers** for both floating point and integer types.
  - ADL-supporting range access functions, including `begin`/`end` (with `r`- and `c`- versions), `size` and `decayed_begin`/-`end`
  - Iterator adaptors: Fully implemented `reverse_iterator` and `move_iterator`.
  - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness) and `pow(Real, int)`
