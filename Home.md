@@ -26,7 +26,7 @@ Constainer provides a `constexpr`-capable set of container templates with interf
 | GCC      | No                | Issue [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3) | Should probably be ready to work once both bugs are fixed.                        |
 | Clang    | Yes: trunk 246282 |                                                                                                                   | Currently, no issues exist that I am aware of.                                    |
 | ICC      | No                | https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler                              | ICC doesn't properly support constexpr yet. It also ICEs on Constainer/Array.hxx. |
-| VC++     | lol               |                                                                                                                   | lol                                                                               |
+| VC++     |                   |                                                                                                                   | lol                                                                               |
 
 ### Notes
 
