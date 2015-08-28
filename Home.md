@@ -5,7 +5,7 @@ Constainer provides a `constexpr`-capable set of container templates with interf
 	constexpr auto str = ("Hello"_cstr + ' ' + "co").replace(6, 2, "constexpr!").append(2, '!').substr(0, 16);
 	static_assert( str == "Hello constexpr!" );
 
-Current features of this library include
+### Current features
 
  - [**Array**](https://github.com/Arcoth/Constainer/blob/master/Array.hxx), an `std::array` clone.
  - [**BasicVector**](https://github.com/Arcoth/Constainer/blob/master/Vector.hxx), an `std::vector` clone.
@@ -19,6 +19,19 @@ Current features of this library include
  - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness) and `pow(Real, int)`
  - .. and more! Check out the [test file](https://github.com/Arcoth/Constainer/blob/master/Testing.cxx) for  examples.
 
-As there is no (quasi-)dynamic memory allocation possible in constant expressions, all containers hold an underlying buffer that also determines their maximum size. However, the size of this buffer can be specified by a corresponding template parameter.
+### Compiler support
 
-Excpetion safety is only marginally implemented. The strong guarantee is, in many scenarios, hard to give, as it is entirely impossible to use try-catch blocks in `constexpr` functions. **Avoid the use of any of the entities in this library unless you want `constexpr`-ness**.
+| Compiler | Support/Version   | Relevant links                                                                                                    | Notes                                                                             |
+|----------|-------------------|-------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| GCC      | No                | Issue [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3) | Should probably be ready to work once both bugs are fixed.                        |
+| Clang    | Yes: trunk 246282 |                                                                                                                   | Currently, no issues exist that I am aware of.                                    |
+| ICC      | No                | https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler                              | ICC doesn't properly support constexpr yet. It also ICEs on Constainer/Array.hxx. |
+| VC++     | lol               |                                                                                                                   | lol                                                                               |
+
+### Notes
+
+As there is no (quasi-)dynamic memory allocation possible in constant expressions, all containers hold an underlying buffer that also determines their maximum size. The size of this buffer can be specified by a corresponding template parameter. **This implies default-constructability for all elements being hold in all containers.** While it is possible to initialize underlying buffers with some given value or even sequence of values, it is far more sensible to wrap the element type accordingly.
+
+Excpetion safety (*giggles*) is only marginally implemented. The strong guarantee is, in many scenarios, hard to give, as it is not permitted to use `try`-blocks in `constexpr` functions<sup>[dcl.constexpr]/(3.4.3)</sup>.
+
+**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
