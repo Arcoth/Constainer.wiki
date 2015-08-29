@@ -1,6 +1,6 @@
 #Constainer
 
-Constainer provides a `constexpr`-capable set of container and algorithm templates with interfaces identical to STL- and Boost-containers.
+Constainer provides a `constexpr`-capable set of container and algorithm templates with interfaces identical to STL- and Boost-containers. 
 
 	constexpr auto str = ("Hello"_cstr + " co").replace(6, 2, "constexpr!")
                                              .append(2, '!').substr(0, 16);
@@ -37,9 +37,6 @@ As our team consists of one sole person at the moment, there is a considerable l
 | ICC      | No                                    | https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler                              | ICC doesn't properly support `constexpr` yet. It also ICEs on Constainer/Array.hxx (with 20150407).                              |
 | VC++     |                                       |                                                                                                                   | lol                                                                                                                              |
 
-### Notes
-
-As there is no (quasi-)dynamic memory allocation possible in constant expressions, all containers hold an underlying buffer that also determines their maximum size. The size of this buffer can be specified by a corresponding template parameter. **This implies default-constructability for all elements being hold in all containers.** While it is possible to initialize underlying buffers with some given value or even sequence of values, it is far more sensible to wrap the element type accordingly.
-
+### Important note
 
 **Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
