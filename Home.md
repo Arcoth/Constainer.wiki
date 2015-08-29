@@ -11,6 +11,7 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
  - [**Array**](https://github.com/Arcoth/Constainer/blob/master/Array.hxx), an `std::array` clone.
  - [**BasicVector**](https://github.com/Arcoth/Constainer/blob/master/Vector.hxx), an `std::vector` clone.
  - [**BasicString**](https://github.com/Arcoth/Constainer/blob/master/String.hxx), an `std::basic_string` clone. 
+ - [**Bitset**](https://github.com/Arcoth/Constainer/blob/master/Bitset.hxx), a bitset with extra functionality
  - [**StableVector**](https://github.com/Arcoth/Constainer/blob/master/StableVector.hxx), a `boost::container::stable_vector` clone. List-like iterator stability meets random-access.
  - [**FlatSet**, **FlatMultiSet**](https://github.com/Arcoth/Constainer/blob/master/FlatSet.hxx), [**FlatMap**, **FlatMultiMap**](https://github.com/Arcoth/Constainer/blob/master/FlatMap.hxx), which are a mix of `boost::container::flat_*` and the standard associative containers. Also, they have corresponding counterparts `StableFlatSet`, `StableFlatMultiSet`, `StableFlatMap` and `StableFlatMultimap`.
  - [**Algorithms**](https://github.com/Arcoth/Constainer/blob/master/Algorithms.hxx) as known from `<algorithm>` and `<iterator>`, and extensions (e.g. `iota_n`, `find_first_not_of`)
