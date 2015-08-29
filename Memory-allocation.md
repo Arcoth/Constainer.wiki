@@ -16,7 +16,7 @@ The default constructor has to initialize all elements, explicitly or through _b
 
 It is presumably optimal if your default constructor has the effect of zero-initializing the entire object, as the buffer can be zero-initialized.
 
-### Vector semantics
+### Vector semantics policy
 
 One of the uglier bits of design: CopyTraits. The default ones are defined as
 
