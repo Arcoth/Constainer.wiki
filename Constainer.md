@@ -1,5 +1,3 @@
-# Constainer
-
 Constainer provides a `constexpr`-capable set of container and algorithm templates with interfaces identical to STL- and Boost-containers.
 
 	constexpr auto str = ("Hello"_cstr + ' ' + "co").replace(6, 2, "constexpr!").append(2, '!').substr(0, 16);
