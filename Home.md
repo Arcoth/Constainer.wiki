@@ -6,7 +6,7 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
                                              .append(2, '!').substr(0, 16);
 	static_assert( str == "Hello constexpr!" );
 
-### Current features
+### Features
 
  - [**Array**](https://github.com/Arcoth/Constainer/blob/master/Array.hxx), an `std::array` clone.
  - [**BasicVector**](https://github.com/Arcoth/Constainer/blob/master/Vector.hxx), an `std::vector` clone.
@@ -19,6 +19,14 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
  - [Iterator adaptors](https://github.com/Arcoth/Constainer/blob/master/Iterator.hxx): Fully implemented `reverse_iterator` and `move_iterator`.
  - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness) and `pow(Real, int)`
  - .. and more! Check out the [test file](https://github.com/Arcoth/Constainer/blob/master/Testing.cxx) for  examples.
+
+### Planned features
+
+As our team consists of one sole person at the moment, there is a considerable limitation in the amount of work that can be put into developing new features. At the moment, these are things that are being worked towards.
+
+ + `printf`. A `constexpr printf` clone. `toString` will be implemented in terms of it.
+ + A circular buffer.
+ + A Regex to DFA converter. This is a large thing and will probably be happening next year. Planning is underway.
 
 ### Compiler support
 
