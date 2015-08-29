@@ -43,7 +43,7 @@ static constexpr void assign( reference r, U&& a ) {
 }
 ```
 
-`destroy` is used within `BasicString` to append the null-terminator to destroyed sequences, such that the string is null-terminated appropriately at all times, even after erasing. This trait policy was originally planned to solely exist for `BasicString` (so that one does not have to copy the implementation of `BasicVector` and rewrite it for use with char traits). However, there is no reason to not enable the user from having more flexibility.
+`destroy` is used within `BasicString` to append the null-terminator to destroyed sequences, such that the string is null-terminated appropriately at all times, even after erasing. This trait policy was originally planned to solely exist for `BasicString` (so that one does not have to copy the implementation of `BasicVector` and rewrite it for use with char traits). However, there is no reason to needlessly restrict the users flexibility, so she can supply an own copy trait mechanism.
 
 ### Memory allocation for non-contiguous containers
 
