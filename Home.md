@@ -32,6 +32,5 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 
 As there is no (quasi-)dynamic memory allocation possible in constant expressions, all containers hold an underlying buffer that also determines their maximum size. The size of this buffer can be specified by a corresponding template parameter. **This implies default-constructability for all elements being hold in all containers.** While it is possible to initialize underlying buffers with some given value or even sequence of values, it is far more sensible to wrap the element type accordingly.
 
-Excpetion safety (*giggles*) is only marginally implemented. The strong guarantee is, in many scenarios, hard to give, as it is not permitted to use `try`-blocks in `constexpr` functions<sup>[dcl.constexpr]/(3.4.3)</sup>.
 
 **Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
