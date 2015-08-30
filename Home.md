@@ -30,7 +30,7 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 As our team consists of one sole person at the moment, there is a considerable limitation in the amount of work that can be put into developing new features. At the moment, these are things that are being worked towards.
 
  + `printf`. A `constexpr printf` clone. `toString` will be implemented in terms of it.
- + A circular buffer, `priority_queue` and perhaps other containers.
+ + A circular buffer, `priority_queue` and heap-algorithms, …
  + A Regex to DFA converter. This is a large thing and will probably be happening next year. Planning is underway.
 
 ### Compiler support
