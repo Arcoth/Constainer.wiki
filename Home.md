@@ -6,6 +6,10 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
                                              .append(2, '!').substr(0, 16);
 	static_assert( str == "Hello constexpr!" );
 
+ + [Features](https://github.com/Arcoth/Constainer/wiki#features) and [planned ones](https://github.com/Arcoth/Constainer/wiki#planned-features)
+ + [Compiler support](https://github.com/Arcoth/Constainer/wiki#compiler-support)
+ + [Disclaimer](https://github.com/Arcoth/Constainer/wiki#disclaimer)
+
 ### Features
 
  - [**Array**](https://github.com/Arcoth/Constainer/blob/master/Array.hxx), an `std::array` clone.
@@ -38,6 +42,6 @@ As our team consists of one sole person at the moment, there is a considerable l
 | ICC      | No                                    | https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler                              | ICC doesn't properly support `constexpr` yet. It also ICEs on Constainer/Array.hxx (with 20150407).                              |
 | VC++     |                                       |                                                                                                                   | lol                                                                                                                              |
 
-### Important note
+#### Disclaimer
 
 **Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
