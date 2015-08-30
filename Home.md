@@ -35,12 +35,12 @@ As our team consists of one sole person at the moment, there is a considerable l
 
 ### Compiler support
 
-| Compiler | Support/Version                       | Relevant links                                                                                                    | Notes                                                                                                                            |
-|----------|---------------------------------------|-------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| GCC      | No                                    | Issue [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3) | Should probably be ready to work once both bugs are fixed.                                                                       |
-| Clang    | Yes: trunk 246282 Partially with 3.6. |                                                                                                                   | No issues exist with trunk that I am aware of. Works partially with 3.6, has issues with stable containers though. See issue [#1](https://github.com/Arcoth/Constainer/issues/1). |
-| ICC      | No                                    | https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler                              | ICC doesn't properly support `constexpr` yet. It also ICEs on Constainer/Array.hxx (with 20150407).                              |
-| VC++     |                                       |                                                                                                                   | lol                                                                                                                              |
+| Compiler | Support/Version                       | Notes                                                                                                                                                                                       |
+|----------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| GCC      | No                                    | See issues [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3). Should probably be ready to work once both bugs are fixed.          |
+| Clang    | Yes: trunk 246282 Partially with 3.6. | No issues exist with trunk that I am aware of. Works partially with 3.6, has issues with stable containers though. See issue [#1](https://github.com/Arcoth/Constainer/issues/1).           |
+| ICC      | No                                    | [ICC doesn't properly support `constexpr` yet](https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler). It also ICEs on `Constainer/Array.hxx` (with 20150407). |
+| VC++     | No                                    | Frankly, a compiler that doesn't support expression SFINAE in 2015 is probably not even worth mentioning.                                                                                                                                                                                          |
 
 #### Disclaimer
 
