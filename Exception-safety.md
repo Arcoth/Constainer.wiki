@@ -1,4 +1,4 @@
-Excpetion safety is only marginally implemented. The strong guarantee is, in many scenarios, tedious to implement, as it is not permitted to use <br>`try`-blocks in `constexpr` functions.<sup>[dcl.constexpr]/(3.4.3)</sup> We can't even use scope guards, as literal types must have trivial destructors.<sup>[basic.types]/(10.5.1)</sup>
+Excpetion safety is only marginally implemented. The strong guarantee is, in many scenarios, tedious to implement, as it is not permitted to use `try`-blocks in <br>`constexpr` functions.<sup>[dcl.constexpr]/(3.4.3)</sup> We can't even use scope guards, as literal types must have trivial destructors.<sup>[basic.types]/(10.5.1)</sup>
 
 **If any special member function of an element type throws an exception, usually no guarantees are given.**
 
