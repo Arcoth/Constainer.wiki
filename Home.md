@@ -42,6 +42,8 @@ As our team consists of one sole person at the moment, there is a considerable l
 | ICC      | No                                    | [ICC doesn't properly support `constexpr` yet](https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler). It also ICEs on `Constainer/Array.hxx` (with 20150407). |
 | VC++     | No                                    | Frankly, a compiler that doesn't support expression SFINAE in 2015 is probably not even worth mentioning.                                                                                                                                                                                          |
 
+**Important note**: ICC is also incompatible because a (soon to be published) "static" version of printf requires string literal operator templates, which ICC does not support at the moment.
+
 #### Disclaimer
 
 **Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
