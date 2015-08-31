@@ -6,15 +6,15 @@ So assuming you're storing class types, there are two options:
 
  - Your class type is an aggregate. Value-initializing an aggregate either value-initializes every member or initializes it via its _brace-or-equal-initializer_. 
 
- - Your class isn't an aggregate but provides a default constructor. It's called if it's non-trivial, otherwise the object is zero-initialized.
+ - Your class is not an aggregate but provides a default constructor. If it isn't user-provided but implicitly-defined, the object is also zero-initialized. If it is trivial, it isn't called. 
 
 ([dcl.init]/5, [dcl.init.aggr]/7)
 
-The default constructor has to initialize all elements, explicitly or through _brace-or-equal-initializer_ s by the members. This is required by [dcl.constexpr]/(3.4.4):
+The default constructor has to initialize all elements - explicitly or through _brace-or-equal-initializer_ s. This is required by an important rule in [dcl.constexpr]/(3.4.4):
 
 ![screenshot from 2015-08-29 18-21-17](https://cloud.githubusercontent.com/assets/3051413/9563242/d275ec54-4e7d-11e5-97c9-f4143c2f060a.png)
 
-It is presumably optimal if your default constructor has the effect of zero-initializing the entire object, as the buffer can be zero-initialized.
+It is presumably optimal wrt to performance if your default constructor has the effect of zero-initializing the object, as the entire buffer can be zero-initialized. As explained above, making sure that your class has a trivial default constructor suffices.
 
 ### Vector semantics policy
 
