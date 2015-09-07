@@ -46,4 +46,4 @@ As our team consists of one sole person at the moment, there is a considerable l
 
 #### Disclaimer
 
-**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partly supported by latest compilers.
+**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a pre-alpha state. It is currently bugged and incomplete, and only partially supported by latest compilers.
