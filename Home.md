@@ -26,12 +26,13 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
  - [**StableVector**](https://github.com/Arcoth/Constainer/blob/master/StableVector.hxx), a `boost::container::stable_vector` clone. List-like iterator stability meets random-access.
  - [**FlatSet**, **FlatMultiSet**](https://github.com/Arcoth/Constainer/blob/master/FlatSet.hxx), [**FlatMap**, **FlatMultiMap**](https://github.com/Arcoth/Constainer/blob/master/FlatMap.hxx), which are a mix of `boost::container::flat_*` and the standard associative containers. And don't forget the stable counterparts `StableFlatSet`, `StableFlatMultiSet`, `StableFlatMap` and `StableFlatMultimap`.
 
-#### Algorithms &  Miscellaneous:
+#### Algorithms, Iterators &  Miscellaneous:
 
  - [**Algorithms**](https://github.com/Arcoth/Constainer/blob/master/Algorithms.hxx) as known from `<algorithm>` and `<iterator>`, and extensions (e.g. `iota_n`, `find_first_not_of`)
- - [ADL-supporting range access](https://github.com/Arcoth/Constainer/blob/master/RangeAccess.hxx) functions, including `begin`/`end` (with `r`- and `c`- versions), `size` and `decayed_begin`/-`end`
+ - [**ADL-supporting range access**](https://github.com/Arcoth/Constainer/blob/master/RangeAccess.hxx) functions, including `begin`/`end` (with `r`- and `c`- versions), `size` and `decayed_begin`/-`end`
  - [Iterator adaptors](https://github.com/Arcoth/Constainer/blob/master/Iterator.hxx): Fully implemented `reverse_iterator`, `move_iterator` and `transform_iterator`.
- - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness) and `pow(Real, int)`
+ - [Iterator concepts](https://github.com/Arcoth/Constainer/blob/master/Operators.hxx) 
+ - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness), `pow(Real, int)`, `pow10(Real)`, normalization and floating point modulo
  - .. and more! Check out the [test file](https://github.com/Arcoth/Constainer/blob/master/Testing.cxx) for  examples.
 
 ### Planned features
