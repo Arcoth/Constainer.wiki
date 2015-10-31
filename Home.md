@@ -12,17 +12,25 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 
 ### Features
 
+#### String converters:
+
+ - [**A static printf implementation**](https://github.com/Arcoth/Constainer/blob/master/StaticPrintf.hxx), fully supporting conventional syntax and more!
+ - Sophisticated [**parsers**](https://github.com/Arcoth/Constainer/blob/master/Parser.hxx) for both floating point and integer types.
+
+#### Containers:
+
  - [**Array**](https://github.com/Arcoth/Constainer/blob/master/Array.hxx), an `std::array` clone.
  - [**BasicVector**](https://github.com/Arcoth/Constainer/blob/master/Vector.hxx), an `std::vector` clone.
  - [**BasicString**](https://github.com/Arcoth/Constainer/blob/master/String.hxx), an `std::basic_string` clone. 
  - [**Bitset**](https://github.com/Arcoth/Constainer/blob/master/Bitset.hxx), an efficient bitset with extra functionality
  - [**StableVector**](https://github.com/Arcoth/Constainer/blob/master/StableVector.hxx), a `boost::container::stable_vector` clone. List-like iterator stability meets random-access.
  - [**FlatSet**, **FlatMultiSet**](https://github.com/Arcoth/Constainer/blob/master/FlatSet.hxx), [**FlatMap**, **FlatMultiMap**](https://github.com/Arcoth/Constainer/blob/master/FlatMap.hxx), which are a mix of `boost::container::flat_*` and the standard associative containers. And don't forget the stable counterparts `StableFlatSet`, `StableFlatMultiSet`, `StableFlatMap` and `StableFlatMultimap`.
+
+#### Algorithms &  Miscellaneous:
+
  - [**Algorithms**](https://github.com/Arcoth/Constainer/blob/master/Algorithms.hxx) as known from `<algorithm>` and `<iterator>`, and extensions (e.g. `iota_n`, `find_first_not_of`)
- - [**A static printf implementation**](https://github.com/Arcoth/Constainer/blob/master/StaticPrintf.hxx), fully supporting conventional syntax and more!
- - [**Sophisticated parsers**](https://github.com/Arcoth/Constainer/blob/master/Parser.hxx) for both floating point and integer types.
  - [ADL-supporting range access](https://github.com/Arcoth/Constainer/blob/master/RangeAccess.hxx) functions, including `begin`/`end` (with `r`- and `c`- versions), `size` and `decayed_begin`/-`end`
- - [Iterator adaptors](https://github.com/Arcoth/Constainer/blob/master/Iterator.hxx): Fully implemented `reverse_iterator` and `move_iterator`.
+ - [Iterator adaptors](https://github.com/Arcoth/Constainer/blob/master/Iterator.hxx): Fully implemented `reverse_iterator`, `move_iterator` and `transform_iterator`.
  - A few mathematical functions, including `safeMul` (floating point multiplication avoiding implicit overflows so as to preserve `constexpr`-ness) and `pow(Real, int)`
  - .. and more! Check out the [test file](https://github.com/Arcoth/Constainer/blob/master/Testing.cxx) for  examples.
 
