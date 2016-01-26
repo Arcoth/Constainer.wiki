@@ -48,4 +48,4 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 
 #### Disclaimer
 
-**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in a alpha state. It is currently bugged and incomplete, and only partially supported by latest compilers.
+**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in alpha state. It is currently bugged and incomplete, and only partially supported by latest compilers.
