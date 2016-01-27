@@ -39,8 +39,8 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 
 | Compiler | Support/Version                       | Notes                                                                                                                                                                                       |
 |----------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **GCC**      | **No** (but should change fairly soon)   | See issues [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3). Should probably be ready to work once both bugs are fixed. Static Printf works atm.     |
-| **Clang**    | **Yes: 3.7.1** Partially with 3.6. | Works partially with 3.6, has problems with stable containers though. See issue [#1](https://github.com/Arcoth/Constainer/issues/1).           |
+| **Clang**    | **Yes: 3.7.1**<br> Partially with 3.6. | Works partially with 3.6, has problems with stable containers though. See issue [#1](https://github.com/Arcoth/Constainer/issues/1).           |
+| **GCC**      | **Partially.**  | See issues [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3). Should probably be ready to work once both bugs are fixed. **Static Printf works**.     |
 | ICC      | No                                    | [ICC doesn't properly support `constexpr` yet](https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler). It also ICEs on `Constainer/Array.hxx` (with 20150407). |
 | VC++     | No                                    | Frankly, a compiler that doesn't support expression SFINAE in 2015 is probably not even worth mentioning.                                                                                                                                                                                          |
 
@@ -48,4 +48,4 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 
 #### Disclaimer
 
-**Avoid usage of any of the entities in this library unless you want `constexpr`-ness**. This library is in alpha state. It is currently bugged and incomplete, and only partially supported by latest compilers.
+**Avoid usage of any entities in this library unless you need constant expressions**. This library is in alpha state, only marginally tested and incomplete.
