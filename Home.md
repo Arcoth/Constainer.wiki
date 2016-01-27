@@ -42,7 +42,7 @@ Constainer provides a `constexpr`-capable set of container and algorithm templat
 | **Clang**    | **Yes: 3.7.1**<br> Partially with 3.6. | Works partially with 3.6, has problems with stable containers though. See issue [#1](https://github.com/Arcoth/Constainer/issues/1).           |
 | **GCC**      | **Partially.**  | See issues [#2](https://github.com/Arcoth/Constainer/issues/2) and [#3](https://github.com/Arcoth/Constainer/issues/3). Should probably be ready to work once both bugs are fixed. **Static Printf works**.     |
 | ICC      | No                                    | [ICC doesn't properly support `constexpr` yet](https://software.intel.com/en-us/articles/c14-features-supported-by-intel-c-compiler). It also ICEs on `Constainer/Array.hxx` (with 20150407). |
-| VC++     | No                                    | Frankly, a compiler that doesn't support expression SFINAE in 2015 is probably not even worth mentioning.                                                                                                                                                                                          |
+| VC++     | No                                    | VC++ runs far behind GCC and Clang, [missing fundamental features like extended `constexpr` and expression SFINAE](http://blogs.msdn.com/b/vcblog/archive/2015/06/19/c-11-14-17-features-in-vs-2015-rtm.aspx).                                                                                                                                    |
 
 **Further notes**: ICC is also incompatible because a (soon to be published) "static" version of printf requires string literal operator templates, which ICC does not support at the moment.  
 
